@@ -19,4 +19,4 @@ for ax,g in zip(axs,['TOTAL','DIRECT','INDIRECT','INDUCED']):
     ax.set_title(NAME[g],loc='left',fontsize=7,color=COL[g],fontweight='bold'); ax.annotate('abcd'[list(axs).index(ax)],xy=(0,1),xycoords='axes fraction',xytext=(-6,6),textcoords='offset points',fontsize=8,fontweight='bold',ha='right',va='baseline'); ax.xaxis.set_major_locator(mpl.ticker.MaxNLocator(3,symmetric=True)); ax.xaxis.set_major_formatter(mpl.ticker.FuncFormatter(lambda v,p:f'{v/1000:g}k'.replace('-','−') if abs(v)>=1000 else f'{v:g}'.replace('-','−')))
 fit_row_equal(fig,axs[:2],0.0,1.0,0.56,1.0,gap=0.05); fit_row_equal(fig,axs[2:],0.0,1.0,0.06,0.48,gap=0.05)
 fig.text(0.5,0.0,'Change in December employment per US$1 million of highway formula apportionment (reduced form)',ha='center',va='bottom',fontsize=7)
-print(check_layout(fig)); save(fig,OUT,'SuppFig2_placebo')
+print(check_layout(fig)); save(fig,OUT,'SuppFig4_placebo')

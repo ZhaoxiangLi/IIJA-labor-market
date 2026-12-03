@@ -9,12 +9,12 @@ from openpyxl.utils import get_column_letter
 from paths import SDIR, TAB
 
 D = {}
-for f in ['fig1', 'fig2', 'fig3', 'fig4', 'fig5', 'suppfig4']:
+for f in ['fig1', 'fig2', 'fig3', 'fig4', 'fig5', 'suppfig_maps', 'suppfig6']:
     D.update(pickle.load(open(SDIR / f'sd_{f}.pkl', 'rb')))
 pl = pd.read_csv(TAB / 'placebo_results.csv')
-D['SuppFig2'] = pl[pl.test.str.startswith(('Reduced form', 'Placebo'))].reset_index(drop=True)
-D['SuppFig3'] = pd.read_csv(TAB / 'first_stage_partial_residuals.csv')
-D['SuppFig5'] = pd.read_csv(SDIR / 'sd_suppfig5.csv')
+D['SuppFig4'] = pl[pl.test.str.startswith(('Reduced form', 'Placebo'))].reset_index(drop=True)
+D['SuppFig5'] = pd.read_csv(TAB / 'first_stage_partial_residuals.csv')
+D['SuppFig7'] = pd.read_csv(SDIR / 'sd_suppfig7.csv')
 
 DESC = {
  'Fig1a': 'Cumulative DOT IIJA outlays 2022-2025 per December 2022 construction worker (map shading, US$ thousand) and December construction employment 2022-2025 (bars), 48 contiguous states.',
@@ -33,10 +33,12 @@ DESC = {
  'Fig5a': 'Stacked event-study estimates, new job postings of recipient vs matched control firms (log points and % difference); 95% CI clustered by firm.',
  'Fig5b': 'Stacked event-study estimates, advertised salaries (log points and % difference); 95% CI clustered by firm.',
  'Fig5c': 'Average % differences from matched controls in Year 1 (h = 0-3), Year 2 (h = 4-7) and two years (h = 0-7).',
- 'SuppFig2': 'Reduced-form and placebo regressions of employment on formula apportionment (panels by channel).',
- 'SuppFig3': 'First-stage partial residuals: formula apportionment and outlays after state and year fixed effects and controls (US$ million).',
- 'SuppFig4': 'State 2SLS estimates by channel across robustness specifications (panels a-c = direct, indirect, induced).',
- 'SuppFig5': 'Absolute standardized mean differences of matching covariates before and after propensity-score matching (posting sample).',
+ 'SuppFig2': 'Annual DOT IIJA outlays by state, 2022-2025 (US$ million, nominal).',
+ 'SuppFig3': 'Percentage change in December QCEW construction employment from the previous December, by state, 2022-2025 (missing = suppressed).',
+ 'SuppFig4': 'Reduced-form and placebo regressions of employment on formula apportionment (panels by channel).',
+ 'SuppFig5': 'First-stage partial residuals: formula apportionment and outlays after state and year fixed effects and controls (US$ million).',
+ 'SuppFig6': 'State 2SLS estimates by channel across robustness specifications (panels a-c = direct, indirect, induced).',
+ 'SuppFig7': 'Absolute standardized mean differences of matching covariates before and after propensity-score matching (posting sample).',
 }
 wb = Workbook(); ws = wb.active; ws.title = 'README'
 ws.append(['Source Data for "Transportation Infrastructure Investment Creates and Redistributes Local Employment Opportunities in the United States"']); ws['A1'].font = Font(bold=True, size=12)

@@ -19,7 +19,7 @@ Outputs are written to `output/` (git-ignored):
 | Folder | Content |
 |---|---|
 | `output/tables/` | estimation results (csv) |
-| `output/figures/` | Figs. 1–5 and Supplementary Figs. 1–5 (PDF and 600-dpi PNG) |
+| `output/figures/` | Figs. 1–5 and Supplementary Figs. 1–7 (PDF and 600-dpi PNG) |
 | `output/figures/submission/` | final-size vector files (PDF, SVG) and 600-dpi TIFF |
 | `output/source_data/Source_Data.xlsx` | Source Data, one sheet per figure panel |
 
@@ -46,14 +46,14 @@ run_all.sh
 
 | Script | Paper items |
 |---|---|
-| `code/analysis/01_state_2sls.py` | State 2SLS: Fig. 2c; Supplementary Tables 4–5, Supplementary Fig. 4; main-model control coefficients |
-| `code/analysis/02_state_supplementary.py` | CES treatment of suppressed 2025 construction cells (Supplementary Table 6); per-capita specification; descriptive series for Figs. 1–2 and first-stage residuals (Supplementary Fig. 3) |
-| `code/analysis/03_placebo.py` | Placebo tests of the formula instrument (Supplementary Note 1, Supplementary Table 1, Supplementary Fig. 2) |
+| `code/analysis/01_state_2sls.py` | State 2SLS: Fig. 2c; Supplementary Tables 4–5, Supplementary Fig. 6; main-model control coefficients |
+| `code/analysis/02_state_supplementary.py` | CES treatment of suppressed 2025 construction cells (Supplementary Table 6); per-capita specification; descriptive series for Figs. 1–2 and first-stage residuals (Supplementary Fig. 5) |
+| `code/analysis/03_placebo.py` | Placebo tests of the formula instrument (Supplementary Note 1, Supplementary Table 1, Supplementary Fig. 4) |
 | `code/analysis/04_msa_j2j_2sls.py` | MSA 2SLS of construction job-to-job flows, all workers and by race (Figs. 3b,c and 4; Supplementary Tables 7–8) |
-| `code/figures/fig1.py` … `fig5.py`, `supp_fig1_framework.py` … `supp_fig5_covariate_balance.py` | Figures (Supplementary Fig. 1 is the TILT framework schematic) |
+| `code/figures/fig1.py` … `fig5.py`, `supp_fig1_framework.py` … `supp_fig7_covariate_balance.py` | Figures (Supplementary Fig. 1 is the TILT framework schematic; Supplementary Figs. 2 and 3 are state maps of outlays and construction employment growth) |
 | `code/figures/make_source_data.py` | `Source_Data.xlsx` |
 
-Figure 5 and Supplementary Fig. 5 are drawn from the derived estimates in `data/firm/`; re-estimating them requires the restricted data described below.
+Figure 5 and Supplementary Fig. 7 are drawn from the derived estimates in `data/firm/`; re-estimating them requires the restricted data described below.
 
 ## Models
 

@@ -12,4 +12,4 @@ ax.axhline(0,c=C['light'],lw=0.5,zorder=0); ax.axvline(0,c=C['light'],lw=0.5,zor
 ax.set_xlabel('Highway formula apportionment, residualized\n(US$ billion)'); ax.set_ylabel('Annual outlays, residualized\n(US$ billion)')
 ax.text(0.04,0.95,'F = 74.5; partial R² = 0.52',transform=ax.transAxes,va='top',fontsize=6.5)
 ax.legend(loc='lower right',fontsize=6.2,frameon=False)
-fit(fig,[(ax,(0,0,1,1))]); print(check_layout(fig)); save(fig,OUT,'SuppFig3_first_stage'); print(sl)
+fit(fig,[(ax,(0,0,1,1))]); print(check_layout(fig)); save(fig,OUT,'SuppFig5_first_stage'); print(sl)
