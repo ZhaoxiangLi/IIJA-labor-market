@@ -1,0 +1,11 @@
+# Core (reproduces all estimates, figures and Source Data from the files in data/)
+numpy==2.2.6
+pandas==2.3.3
+matplotlib==3.10.9
+openpyxl==3.1.5
+pillow==12.3.0
+pypdf==7.1.1
+# Only for code/firm_restricted (requires licensed Revelio Labs data)
+linearmodels>=6.0
+scipy>=1.11
+scikit-learn>=1.3

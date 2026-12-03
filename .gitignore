@@ -1,0 +1,9 @@
+output/
+raw/
+restricted_revelio/
+__pycache__/
+*.pyc
+.DS_Store
+._*
+.Rhistory
+.RData

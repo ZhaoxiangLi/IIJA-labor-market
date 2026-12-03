@@ -1,0 +1,8 @@
+method,variable,treated_mean,control_mean,standardized_mean_difference,abs_smd,matched_treated_firms,matched_control_firms
+"Salary-trend strict NN, exact state/industry/age",pre_mean_log_salary,11.256609015923923,11.240153378035005,0.060518782753162456,0.060518782753162456,82,125
+"Salary-trend strict NN, exact state/industry/age",pre_salary_slope,0.013388889301938567,0.015945374893581086,-0.08682393347729452,0.08682393347729452,82,125
+"Salary-trend strict NN, exact state/industry/age",pre_salary_early_mean,11.232363025547254,11.212299353406438,0.07036795326500067,0.07036795326500067,82,125
+"Salary-trend strict NN, exact state/industry/age",pre_salary_late_mean,11.278463113233196,11.268887153020357,0.03499362137917385,0.03499362137917385,82,125
+"Salary-trend strict NN, exact state/industry/age",pre_salary_observed_share,0.9557926829268293,0.9557926829268293,0.0,0.0,82,125
+"Salary-trend strict NN, exact state/industry/age",ln_employee_size,4.3542258454369716,4.2631495471086565,0.06690746945183851,0.06690746945183851,82,125
+"Salary-trend strict NN, exact state/industry/age",company_age,26.573170731707318,26.487804878048777,0.004487538567736942,0.004487538567736942,82,125
